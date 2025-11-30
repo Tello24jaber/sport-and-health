@@ -102,6 +102,7 @@ body {
 #learned .section-title::before { content: '📚'; }
 #insights .section-title::before { content: '💡'; }
 #conclusion .section-title::before { content: '🎯'; }
+#video .section-title::before { content: '🎬'; }
 
 .section-text {
     font-size: 1.05rem;
@@ -121,6 +122,43 @@ body {
    Team Section
    =========================================== */
 #team .section-title::before { content: '👥'; }
+
+/* ===========================================
+   Video Section
+   =========================================== */
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+}
+
+.video-caption {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #666;
+    font-style: italic;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    border-right: 3px solid #ff9800;
+}
 
 .team-grid {
     display: grid;
