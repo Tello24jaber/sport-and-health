@@ -12,10 +12,9 @@ html {
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, 'Arial', sans-serif;
-    background: linear-gradient(135deg, #e8f5e9 0%, #e3f2fd 50%, #f3e5f5 100%);
-    background-attachment: fixed;
-    color: #333;
+    font-family: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
     line-height: 1.8;
     direction: rtl;
     text-align: right;
@@ -35,35 +34,25 @@ body {
    Header
    =========================================== */
 .header {
-    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 50%, #43a047 100%);
+    background: linear-gradient(135deg, #166534 0%, #22c55e 100%);
     color: white;
     padding: 50px 20px;
     text-align: center;
-    position: relative;
-    overflow: hidden;
-}
-
-.header::before {
-    content: '🏃‍♂️ 🏋️ 🚴 ⚽ 🏊';
-    position: absolute;
-    top: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 1.5rem;
-    opacity: 0.3;
-    letter-spacing: 20px;
 }
 
 .header h1 {
     font-size: 2.2rem;
     font-weight: 700;
     margin-bottom: 12px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.header h1 i {
+    margin-left: 10px;
 }
 
 .header .subtitle {
     font-size: 1.15rem;
-    opacity: 0.95;
+    opacity: 0.9;
     font-weight: 500;
 }
 
@@ -71,43 +60,40 @@ body {
    Sections
    =========================================== */
 .section {
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: #ffffff;
     border-radius: 12px;
-    padding: 30px;
-    margin: 25px 0;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    border-right: 5px solid #2e7d32;
+    padding: 28px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-right: 4px solid #16a34a;
 }
 
 .section-title {
-    font-size: 1.5rem;
-    color: #1b5e20;
+    font-size: 1.4rem;
+    color: #166534;
     margin-bottom: 20px;
     padding-bottom: 12px;
-    border-bottom: 3px solid #c8e6c9;
+    border-bottom: 2px solid #dcfce7;
     display: flex;
     align-items: center;
     gap: 10px;
+    font-weight: 700;
 }
 
 .section-title::before {
-    content: '💪';
-    font-size: 1.3rem;
+    display: none;
 }
 
-#overview .section-title::before { content: '📋'; }
-#questions .section-title::before { content: '❓'; }
-#answers .section-title::before { content: '✅'; }
-#visualization .section-title::before { content: '📊'; }
-#learned .section-title::before { content: '📚'; }
-#insights .section-title::before { content: '💡'; }
-#conclusion .section-title::before { content: '🎯'; }
-#video .section-title::before { content: '🎬'; }
+.section-title i {
+    font-size: 1.2rem;
+    color: #16a34a;
+}
 
 .section-text {
-    font-size: 1.05rem;
-    color: #444;
+    font-size: 1.1rem;
+    color: #475569;
     text-align: justify;
+    line-height: 2;
 }
 
 .section-number {
@@ -121,7 +107,68 @@ body {
 /* ===========================================
    Team Section
    =========================================== */
-#team .section-title::before { content: '👥'; }
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.team-card {
+    background: #f0fdf4;
+    padding: 24px 18px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #bbf7d0;
+}
+
+.team-avatar {
+    width: 60px;
+    height: 60px;
+    background: #16a34a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.member-name {
+    font-size: 1.1rem;
+    color: #166534;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.member-role {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+.member-role-en {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-style: italic;
+    direction: ltr;
+    margin-bottom: 10px;
+}
+
+.member-section {
+    display: inline-block;
+    font-size: 0.8rem;
+    color: #166534;
+    padding: 5px 12px;
+    background: #dcfce7;
+    border-radius: 15px;
+    margin-top: 6px;
+}
+
+.member-section i {
+    margin-left: 5px;
+}
 
 /* ===========================================
    Video Section
@@ -130,12 +177,12 @@ body {
     position: relative;
     width: 100%;
     max-width: 800px;
-    margin: 0 auto 20px auto;
-    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    margin: 0 auto;
+    padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
 .video-container iframe {
@@ -145,83 +192,7 @@ body {
     width: 100%;
     height: 100%;
     border: none;
-    border-radius: 12px;
-}
-
-.video-caption {
-    text-align: center;
-    font-size: 0.95rem;
-    color: #666;
-    font-style: italic;
-    margin-top: 15px;
-    padding: 12px 20px;
-    background-color: #f5f5f5;
-    border-radius: 8px;
-    border-right: 3px solid #ff9800;
-}
-
-.team-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.team-card {
-    background: linear-gradient(145deg, #e8f5e9, #c8e6c9);
-    padding: 25px 20px;
-    border-radius: 12px;
-    text-align: center;
-    border: 2px solid transparent;
-    position: relative;
-}
-
-.team-card.featured {
-    background: linear-gradient(145deg, #fff8e1, #ffecb3);
-    border: 2px solid #ffc107;
-    transform: scale(1.02);
-    box-shadow: 0 6px 20px rgba(255, 193, 7, 0.3);
-}
-
-.team-card.featured::before {
-    content: '⭐';
-    position: absolute;
-    top: -10px;
-    right: 50%;
-    transform: translateX(50%);
-    font-size: 1.5rem;
-}
-
-.member-name {
-    font-size: 1.25rem;
-    color: #1b5e20;
-    margin-bottom: 10px;
-    font-weight: 700;
-}
-
-.team-card.featured .member-name {
-    color: #e65100;
-}
-
-.member-role {
-    font-size: 0.95rem;
-    color: #555;
-    margin-bottom: 5px;
-}
-
-.member-role-en {
-    font-size: 0.85rem;
-    color: #777;
-    font-style: italic;
-    direction: ltr;
-    margin-bottom: 10px;
-}
-
-.member-section {
-    font-size: 0.85rem;
-    color: #777;
-    padding-top: 10px;
-    border-top: 1px dashed #aaa;
-    margin-top: 10px;
+    border-radius: 16px;
 }
 
 /* ===========================================
@@ -234,31 +205,31 @@ body {
 
 .questions-list li {
     position: relative;
-    padding: 18px 20px;
+    padding: 16px 20px;
+    padding-left: 55px;
     margin-bottom: 12px;
-    background: linear-gradient(90deg, #f1f8e9, #fff);
-    border-radius: 10px;
-    border-right: 4px solid #43a047;
-    font-size: 1.05rem;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    background: #f0fdf4;
+    border-radius: 8px;
+    border-right: 3px solid #16a34a;
+    font-size: 1rem;
 }
 
 .questions-list li::before {
     content: counter(question-counter);
     counter-increment: question-counter;
     position: absolute;
-    left: 15px;
+    left: 14px;
     top: 50%;
     transform: translateY(-50%);
-    width: 32px;
-    height: 32px;
-    background: linear-gradient(135deg, #2e7d32, #43a047);
+    width: 30px;
+    height: 30px;
+    background: #16a34a;
     color: white;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: bold;
 }
 
@@ -266,11 +237,11 @@ body {
    Answers Section
    =========================================== */
 .answers-group {
-    margin-bottom: 25px;
+    margin-bottom: 20px;
     padding: 20px;
-    background: linear-gradient(135deg, #f9fbe7, #f1f8e9);
-    border-radius: 10px;
-    border-right: 3px solid #8bc34a;
+    background: #f0fdf4;
+    border-radius: 8px;
+    border-right: 3px solid #16a34a;
 }
 
 .answers-group:last-child {
@@ -278,12 +249,17 @@ body {
 }
 
 .answers-subtitle {
-    font-size: 1.15rem;
-    color: #33691e;
-    margin-bottom: 15px;
+    font-size: 1.05rem;
+    color: #166534;
+    margin-bottom: 14px;
     display: flex;
     align-items: center;
     gap: 8px;
+    font-weight: 600;
+}
+
+.answers-subtitle i {
+    color: #16a34a;
 }
 
 .answers-list {
@@ -291,73 +267,56 @@ body {
 }
 
 .answers-list li {
-    padding: 12px 18px;
-    margin-bottom: 10px;
-    background-color: rgba(255,255,255,0.8);
-    border-radius: 8px;
-    font-size: 1rem;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .highlight {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #2e7d32, #43a047);
+    background: #16a34a;
     color: white;
     width: 32px;
     height: 32px;
+    min-width: 32px;
     border-radius: 50%;
-    margin-left: 10px;
     font-weight: bold;
     font-size: 1rem;
 }
 
 /* ===========================================
-   Chart Section - Enhanced
+   Chart Section
    =========================================== */
 .chart-container {
-    background: linear-gradient(145deg, #fff, #f5f5f5);
-    padding: 35px;
-    border-radius: 15px;
-    box-shadow: inset 0 2px 10px rgba(0,0,0,0.05);
+    background: #f0fdf4;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #bbf7d0;
 }
 
 .chart-title {
     text-align: center;
-    font-size: 1.3rem;
-    color: #1b5e20;
-    margin-bottom: 35px;
-    font-weight: 700;
+    font-size: 1.15rem;
+    color: #166534;
+    margin-bottom: 28px;
+    font-weight: 600;
 }
 
 .chart {
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    gap: 50px;
-    height: 320px;
+    gap: 40px;
+    height: 280px;
     padding: 20px 0;
-    background: 
-        repeating-linear-gradient(
-            0deg,
-            transparent,
-            transparent 50px,
-            #e0e0e0 50px,
-            #e0e0e0 51px
-        );
-    border-bottom: 3px solid #333;
-    position: relative;
-}
-
-.chart::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 3px;
-    height: 100%;
-    background-color: #333;
+    border-bottom: 2px solid #bbf7d0;
 }
 
 .bar-wrapper {
@@ -367,69 +326,64 @@ body {
 }
 
 .bar {
-    width: 90px;
-    border-radius: 10px 10px 0 0;
+    width: 70px;
+    border-radius: 8px 8px 0 0;
     display: flex;
     align-items: flex-start;
     justify-content: center;
-    position: relative;
-    box-shadow: 0 -4px 15px rgba(0,0,0,0.2);
 }
 
 .bar.bar-1 {
-    background: linear-gradient(180deg, #1b5e20 0%, #2e7d32 50%, #43a047 100%);
+    background: #166534;
 }
 
 .bar.bar-2 {
-    background: linear-gradient(180deg, #0277bd 0%, #0288d1 50%, #03a9f4 100%);
+    background: #16a34a;
 }
 
 .bar.bar-3 {
-    background: linear-gradient(180deg, #e65100 0%, #ef6c00 50%, #ff9800 100%);
+    background: #22c55e;
 }
 
 .bar-value {
     color: white;
     font-weight: bold;
-    font-size: 1.6rem;
-    padding-top: 15px;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    font-size: 1.3rem;
+    padding-top: 14px;
 }
 
 .bar-label {
     text-align: center;
-    margin-top: 15px;
-    font-size: 1rem;
-    color: #333;
-    max-width: 110px;
-    line-height: 1.5;
-    font-weight: 600;
+    margin-top: 14px;
+    font-size: 0.9rem;
+    color: #64748b;
+    max-width: 90px;
+    line-height: 1.4;
+    font-weight: 500;
 }
 
 .chart-legend {
     display: flex;
     justify-content: center;
-    gap: 30px;
-    margin-top: 30px;
-    padding-top: 20px;
-    border-top: 2px dashed #ccc;
+    gap: 28px;
+    margin-top: 24px;
+    padding-top: 16px;
     flex-wrap: wrap;
 }
 
 .legend-item {
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-size: 0.95rem;
-    color: #444;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: #64748b;
     font-weight: 500;
 }
 
 .legend-color {
-    width: 24px;
-    height: 24px;
-    border-radius: 6px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
 }
 
 /* ===========================================
@@ -438,73 +392,75 @@ body {
 .insights-container {
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 14px;
 }
 
 .insight-card {
     display: flex;
     align-items: flex-start;
-    gap: 18px;
-    padding: 22px;
-    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
-    border-radius: 12px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    gap: 16px;
+    padding: 20px;
+    background: #f0fdf4;
+    border-radius: 10px;
+    border-right: 3px solid #16a34a;
 }
 
 .insight-number {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 45px;
-    height: 45px;
-    min-width: 45px;
-    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    background: #16a34a;
     color: white;
     border-radius: 50%;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     font-weight: bold;
-    box-shadow: 0 3px 10px rgba(46, 125, 50, 0.4);
 }
 
 .insight-card p {
-    font-size: 1.08rem;
-    color: #333;
+    font-size: 1rem;
+    color: #475569;
     margin: 0;
-    padding-top: 10px;
+    padding-top: 8px;
+    line-height: 1.7;
 }
 
 /* ===========================================
    Conclusion Section
    =========================================== */
 .conclusion-text {
-    background: linear-gradient(135deg, #fff8e1, #ffecb3);
-    padding: 28px;
-    border-radius: 12px;
-    border-right: 5px solid #ff9800;
-    box-shadow: 0 3px 15px rgba(255, 152, 0, 0.2);
+    background: #fef9e7;
+    padding: 24px;
+    border-radius: 10px;
+    border-right: 4px solid #d4a017;
 }
 
 /* ===========================================
    Footer
    =========================================== */
 .footer {
-    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+    background: linear-gradient(135deg, #166534 0%, #16a34a 100%);
     color: white;
     text-align: center;
-    padding: 30px 20px;
+    padding: 35px 20px;
     margin-top: 40px;
 }
 
-.footer p {
+.footer-content p {
     font-size: 1rem;
-    opacity: 0.95;
+    margin-bottom: 6px;
 }
 
-.footer::before {
-    content: '🏆 الرياضة حياة 🏆';
-    display: block;
-    margin-bottom: 10px;
-    font-size: 1.1rem;
+.footer-content p i {
+    color: #bbf7d0;
+    margin: 0 6px;
+}
+
+.footer .copyright {
+    font-size: 0.9rem;
+    opacity: 0.85;
 }
 
 /* ===========================================
@@ -512,21 +468,16 @@ body {
    =========================================== */
 @media (max-width: 768px) {
     .header h1 {
-        font-size: 1.7rem;
+        font-size: 1.8rem;
     }
 
     .header .subtitle {
         font-size: 1rem;
     }
 
-    .header::before {
-        font-size: 1.2rem;
-        letter-spacing: 10px;
-    }
-
     .section {
-        padding: 22px;
-        margin: 18px 0;
+        padding: 24px;
+        margin: 16px 0;
     }
 
     .section-title {
@@ -535,34 +486,24 @@ body {
 
     .team-grid {
         grid-template-columns: 1fr;
-    }
-
-    .team-card.featured {
-        order: -1;
-        transform: scale(1);
+        gap: 16px;
     }
 
     .chart {
         flex-direction: row;
-        gap: 25px;
+        gap: 24px;
         height: auto;
-        min-height: 280px;
+        min-height: 250px;
         flex-wrap: wrap;
-        background: none;
-        border-bottom: 2px solid #333;
-    }
-
-    .chart::before {
-        display: none;
     }
 
     .bar {
-        width: 70px;
+        width: 65px;
     }
 
     .bar-label {
-        font-size: 0.9rem;
-        max-width: 90px;
+        font-size: 0.85rem;
+        max-width: 80px;
     }
 
     .questions-list li {
@@ -571,13 +512,13 @@ body {
     }
 
     .insight-card {
-        padding: 18px;
+        padding: 20px;
     }
 
     .insight-number {
-        width: 40px;
-        height: 40px;
-        min-width: 40px;
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
         font-size: 1.1rem;
     }
 }
@@ -587,25 +528,25 @@ body {
         font-size: 1.5rem;
     }
 
-    .header::before {
-        display: none;
+    .container {
+        padding: 0 16px;
     }
 
     .chart {
-        gap: 18px;
+        gap: 16px;
     }
 
     .bar {
-        width: 55px;
+        width: 50px;
     }
 
     .bar-value {
-        font-size: 1.3rem;
+        font-size: 1.2rem;
     }
 
     .bar-label {
-        font-size: 0.85rem;
-        max-width: 75px;
+        font-size: 0.8rem;
+        max-width: 65px;
     }
 
     .section-text {
@@ -613,10 +554,6 @@ body {
     }
 
     .chart-container {
-        padding: 20px 15px;
-    }
-
-    .chart-legend {
-        gap: 15px;
+        padding: 20px 16px;
     }
 }

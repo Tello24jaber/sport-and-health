@@ -4,7 +4,6 @@ const chartData = [
     { label: '', value: 2, colorClass: 'bar-2' },
     { label: '', value: 3, colorClass: 'bar-3' }
 ];
-
 // Maximum value for scaling
 const maxValue = Math.max(...chartData.map(item => item.value));
 
@@ -57,9 +56,9 @@ function updateLegend() {
     legendContainer.innerHTML = '';
     
     const legendData = [
-        { label: 'يمارس يومياً', color: 'linear-gradient(180deg, #1b5e20, #43a047)' },
-        { label: 'يمارس ٣-٤ مرات أسبوعياً', color: 'linear-gradient(180deg, #0277bd, #03a9f4)' },
-        { label: 'يمارس من حين لآخر', color: 'linear-gradient(180deg, #e65100, #ff9800)' }
+        { label: 'يمارس يومياً', color: '#166534' },
+        { label: 'يمارس ٣-٤ مرات أسبوعياً', color: '#16a34a' },
+        { label: 'يمارس من حين لآخر', color: '#22c55e' }
     ];
     
     legendData.forEach(item => {
